@@ -12,5 +12,5 @@ First, I trust my CTO's recommendations. There are many discussions out there th
 ### Why create the UI programmatically and not through Interface Builder?
 Again, my CTO says so. Code gives full control. 
 
-### Why most examples are in OS X and not iOS?
+### Why are most examples in OS X and not iOS?
 Most Swift resources, tutorials and guides out there are on iOS. OS X samples on Swift are still scarce (mostly in Objective-C).
